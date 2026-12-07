@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#photoresistor" class="md-skip">
+        <a href="#final-components" class="md-skip">
           Skip to content
         </a>
       
@@ -588,6 +588,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#final-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pin-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pin Table
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#component-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Component Selection
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Component Selection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#photoresistor" class="md-nav__link">
     <span class="md-ellipsis">
       Photoresistor
@@ -595,8 +623,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#op-amp" class="md-nav__link">
     <span class="md-ellipsis">
       Op Amp
@@ -604,13 +632,18 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#5v-regulator" class="md-nav__link">
     <span class="md-ellipsis">
       5V Regulator
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -931,6 +964,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#final-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pin-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pin Table
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#component-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Component Selection
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Component Selection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#photoresistor" class="md-nav__link">
     <span class="md-ellipsis">
       Photoresistor
@@ -938,8 +999,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#op-amp" class="md-nav__link">
     <span class="md-ellipsis">
       Op Amp
@@ -947,13 +1008,18 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#5v-regulator" class="md-nav__link">
     <span class="md-ellipsis">
       5V Regulator
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -982,6 +1048,52 @@
 
   <h1>Component Selection</h1>
 
+<h2 id="final-components">Final Components</h2>
+<ul>
+<li>5V Regulator LM7805</li>
+<li>1A Fuse</li>
+<li>9V 3A wall power supply 0930</li>
+<li>Photoresistor GL5528</li>
+<li>Op Amp MCP6004</li>
+</ul>
+<h2 id="pin-table">Pin Table</h2>
+<table>
+<thead>
+<tr>
+<th><strong>Microcontroller Pin</strong></th>
+<th><strong>Component Connected</strong></th>
+<th><strong>Function</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RA0</td>
+<td>Pin 7 on Op Amp</td>
+<td>Receives data from photoresistor</td>
+</tr>
+<tr>
+<td>RA1</td>
+<td>Header Pin 7</td>
+<td>Output to Logan's board</td>
+</tr>
+<tr>
+<td>RA2</td>
+<td>Header Pin 5</td>
+<td>Backup header connection</td>
+</tr>
+<tr>
+<td>RD1</td>
+<td>Push Switch</td>
+<td>Debug Button</td>
+</tr>
+<tr>
+<td>RD2</td>
+<td>Blue LED</td>
+<td>Debug LED</td>
+</tr>
+</tbody>
+</table>
+<h2 id="component-selection">Component Selection</h2>
 <h3 id="photoresistor">Photoresistor</h3>
 <table>
 <thead>
