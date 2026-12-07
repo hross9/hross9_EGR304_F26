@@ -1,5 +1,5 @@
 ---
-title: PCB
+title: Resources
 ---
 
 <img width="867" height="936" alt="Screenshot 2026-11-09 133730" src="https://github.com/user-attachments/assets/59bc18e9-fa50-4b92-9005-d9c1145925cf" />
