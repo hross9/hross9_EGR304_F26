@@ -1,6 +1,25 @@
 ---
 title: Component Selection
 ---
+## Final Components
+* 5V Regulator LM7805
+* 1A Fuse
+* 9V 3A wall power supply 0930
+* Photoresistor GL5528
+* Op Amp MCP6004
+
+## Pin Table
+| **Microcontroller Pin** | **Component Connected** | **Function** |
+| --- | --- | --- |
+| RA0 | Pin 7 on Op Amp | Receives data from photoresistor |
+| RA1 | Header Pin 7 | Output to Logan's board |
+| RA2 | Header Pin 5 | Backup header connection |
+| RD1 | Push Switch | Debug Button |
+| RD2 | Blue LED | Debug LED |
+
+
+## Component Selection
+
 ### Photoresistor
 
 | **Component** | **Image** | **Pros** | **Cons** |
