@@ -2,10 +2,54 @@
 title: Resources
 ---
 
-<img width="867" height="936" alt="Screenshot 2026-11-09 133730" src="https://github.com/user-attachments/assets/59bc18e9-fa50-4b92-9005-d9c1145925cf" />
-Figure 1: Top copper layer of PCB design
+The KiCad folder of the project can be found [here](https://github.com/user-attachments/files/35758935/PIC_HR.zip).
+The MPLab folder of the project can be found [here](https://github.com/user-attachments/files/36008477/pcb_hr.X.zip)
 
-<img width="852" height="927" alt="Screenshot 2026-11-09 133744" src="https://github.com/user-attachments/assets/523f8629-e328-4980-85e8-a30257fe68f4" />
-Figure 2: Bottom copper layer of PCB design
+```
+#include "mcc_generated_files/system/system.h"
+#include "stdio.h"
 
-The Project zip can be found [here](https://github.com/user-attachments/files/34599895/PIC_HR.zip), the Gerber files can be found [here](https://github.com/user-attachments/files/34599913/Ross104.zip), and the PDF can be found [Ross104.pdf](https://github.com/user-attachments/files/34599945/Ross104.pdf)
+int main(void)
+{
+    SYSTEM_Initialize();
+    UART1_Initialize();
+    UART1_Enable();
+    ADC_Initialize();
+    ADC_Enable();
+    uint16_t ADCResult;
+    ADC_ChannelSelect(ADC_CHANNEL_ANA0);
+    led_SetHigh();
+    header7_SetHigh();
+    __delay_ms(500);
+    led_SetLow();
+    header7_SetLow();
+
+    while(1)
+    {
+       
+        ADC_ConversionStart();
+        while(!ADC_IsConversionDone()){
+        }
+        ADCResult = ADC_ConversionResultGet();
+        
+        if (ADCResult > 3000){
+            led_SetHigh();
+            header7_SetHigh();
+        }
+        if (ADCResult < 3000) {
+            led_SetLow();
+            header7_SetLow();
+        }
+        
+        
+        if (button_GetValue() == 1){
+            __delay_ms(20);
+            while (button_GetValue() == 1){
+                header7_SetLow();
+                led_SetLow();
+            }
+            __delay_ms(100);
+        }
+    }    
+}
+```
